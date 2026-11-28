@@ -1,0 +1,4 @@
+N=2 eps=0.1 kappa=1.0 K=30 nq=6 vac_tau=1.08229 vac_F=0.933326 vac_slack=0.148961 lam_min_full=0.142375 lam_min_n10=0.143781 ell_top=8.568
+N=2 eps=0.1 kappa=1.0 K=50 nq=6 vac_tau=1.08229 vac_F=0.935637 vac_slack=0.146649 lam_min_full=0.139723 lam_min_n10=0.141156 ell_top=11.19
+N=2 eps=0.1 kappa=1.0 K=70 nq=6 vac_tau=1.08229 vac_F=0.965565 vac_slack=0.116721 lam_min_full=0.107195 lam_min_n10=0.109142 ell_top=13.33
+N=2 eps=0.1 kappa=1.0 K=100 nq=6 vac_tau=1.08229 vac_F=4.59051 vac_slack=-3.50822 lam_min_full=-60.094 lam_min_n10=-10.5813 ell_top=16.04

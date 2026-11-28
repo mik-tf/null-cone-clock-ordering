@@ -1,0 +1,6 @@
+N=1 eps=0.01 kappa=1.0 K=100 nq=6 vac_tau=0.997793 vac_F=0.992149 vac_slack=0.00564456 lam_min_full=0.00522184 lam_min_n10=0.00522952 ell_top=5.932
+N=1 eps=0.01 kappa=1.0 K=200 nq=6 vac_tau=0.997793 vac_F=0.99216 vac_slack=0.00563372 lam_min_full=0.00521448 lam_min_n10=0.00522099 ell_top=8.435
+N=1 eps=0.01 kappa=1.0 K=400 nq=6 vac_tau=0.997793 vac_F=0.992165 vac_slack=0.00562793 lam_min_full=0.0052105 lam_min_n10=0.00521635 ell_top=11.97
+N=1 eps=0.01 kappa=1.0 K=800 nq=6 vac_tau=0.997793 vac_F=0.992172 vac_slack=0.00562141 lam_min_full=0.00520515 lam_min_n10=0.00521068 ell_top=16.98
+N=1 eps=0.01 kappa=1.0 K=1600 nq=6 vac_tau=0.997793 vac_F=1.02744 vac_slack=-0.0296418 lam_min_full=-0.0719994 lam_min_n10=-0.0401444 ell_top=24.05
+N=1 eps=0.01 kappa=1.0 K=1600 nq=16 vac_tau=0.997793 vac_F=1.02744 vac_slack=-0.0296418 lam_min_full=-0.0719708 lam_min_n10=-0.0401444 ell_top=24.05

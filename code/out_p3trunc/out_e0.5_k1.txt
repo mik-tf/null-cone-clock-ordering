@@ -1,0 +1,2 @@
+N=1 eps=0.5 kappa=1.0 K=100 nq=6 vac_tau=0.642374 vac_F=2.91498e+20 vac_slack=-2.91498e+20 lam_min_full=-7.30628e+29 lam_min_n10=-6.40558e+20 ell_top=14.72
+N=1 eps=0.5 kappa=1.0 K=100 nq=16 vac_tau=0.642374 vac_F=2.91498e+20 vac_slack=-2.91498e+20 lam_min_full=-5.70509e+29 lam_min_n10=-6.40558e+20 ell_top=14.72
