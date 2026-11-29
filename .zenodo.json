@@ -21,7 +21,7 @@
     "operator ordering"
   ],
   "license": "cc-by-4.0",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "related_identifiers": [
     {
       "identifier": "https://github.com/mik-tf/null-cone-clock-ordering",

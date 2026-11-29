@@ -8,8 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
 doi: "10.5281/zenodo.24575468"
-version: "1.1.0"
-date-released: "2026-11-28"
+version: "1.2.0"
+date-released: "2026-11-29"
 abstract: "On a vacuum null cone the affine length of a generator is a clock, bounded below by a convex function of the conformal length. We ask whether this bound survives quantization in the null-cone scheme of Chandrasekaran. For a free system with N canonical pairs we prove an operator family bound, the expectation bound in every state, and the operator inequality on a spectral window of the length operator. Ordering matters at order hbar: the expectation bound holds in the Weyl ordering, fails at the vacuum for small kappa when the zero-point constant is removed from the shear, and survives, at the vacuum and for small kappa, removal of any fraction below one of it. The full operator inequality tau >= F_eps(ell) is false. At N=1 the vacuum is a counterexample for a domain reason, and the Fock-truncated inequality, which holds at small cutoff, fails at large cutoff: we certify a negative vacuum entry at total occupation K=300 and K=400 (epsilon=0.1, kappa=1), and a sketch, not a proof, suggests that it tends to minus infinity as K goes to infinity. Theorem 1, the expectation bound and the window statement hold for every truncation. Version 1.1 withdraws Conjectures 1 and 2 (see the Correction)."
 repository-code: "https://github.com/mik-tf/null-cone-clock-ordering"
 license: CC-BY-4.0
