@@ -1,5 +1,5 @@
-"""Q1 first test (born-phase/scoping.md): weak-value clock bound  Re tau_w(ell) >= F_eps(ell)  for Gaussian states.
-Reuses paper 9's shear_clock_quantum.py (read only, imported; no bytecode written there).
+"""First test of a weak-value clock bound:  Re tau_w(ell) >= F_eps(ell)  for Gaussian states.
+Reuses the one-mode paper's shear_clock_quantum.py (read only, imported; no bytecode written there).
 tau_w(l_j) = <l_j|tau|psi>/<l_j|psi>, |l_j> eigenvectors of the (truncated) ell_hat; p_j = |<l_j|psi>|^2.
 margin_j = Re tau_w(l_j) - F_eps(l_j), kept where p_j >= pmin.  Also the averaged margin <tau> - <F(ell_hat)>.
 States: pure Gaussian = displaced, squeezed (and for N=2 beam-split / two-mode squeezed) vacua of the Williamson modes,

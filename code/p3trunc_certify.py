@@ -1,6 +1,6 @@
 """Certify (python-flint balls) that the vacuum slack tau_K - F(ell_K) is NEGATIVE, N=1.
 usage: p3trunc_certify.py eps kappa K [n_gl] [m_sub]
-Certified statement (about the operators defined by the double-precision data eps, kappa, L of paper9_core.model):
+Certified statement (about the operators defined by the double-precision data eps, kappa, L of the one-mode paper's core model):
   UB  >= <e0| tau_K |e0>  (exact integral eps*int e^t exp(Xi_K(t)) dt, composite Gauss-Legendre + rigorous remainder)
   LB  <= <e0| F(ell_K) |e0>  (F = true D_max inverse, from interval dmax; spectral calculus through a rigorous
                               residual/defect certificate of float eigenpairs, Frobenius Lipschitz stability)

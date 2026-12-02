@@ -1,5 +1,5 @@
 #!/bin/bash
-# Reproduces the Section 5 numeric table of Paper 9 (referee r1 item M3). Usage: run_table.sh PYTHON
+# Reproduces the Section 5 numeric table of the one-mode paper. Usage: run_table.sh PYTHON
 # (a python with numpy, scipy, mpmath). Run from this directory. One output file per (N, K, eps) in out/.
 # Waits (max 10 h) for the 1-minute load to drop below 40, then runs at nice 19 on 3 threads.
 # Items are ordered cheap first; no new item starts after the wall budget (WALL_BUDGET s, default 7200 = 6 core-h at 3 cores).

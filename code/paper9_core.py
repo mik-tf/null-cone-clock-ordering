@@ -1,4 +1,4 @@
-"""Verbatim copy of dmax, Fclock, model from Paper 9 code/shear_clock_quantum.py (same F_eps and same bracket model).
+"""Verbatim copy of dmax, Fclock, model from the one-mode paper's code/shear_clock_quantum.py (same F_eps and same bracket model).
 Copied so this directory is self contained; do not edit."""
 import numpy as np, mpmath as mp
 from scipy.linalg import schur

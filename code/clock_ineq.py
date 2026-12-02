@@ -1,9 +1,9 @@
-"""P3 kill test: operator clock inequality  tau_hat >= F_eps(ell_hat)  at finite N (Paper 9, Conjecture 2).
+"""Fock-truncation kill test: operator clock inequality  tau_hat >= F_eps(ell_hat)  at finite N (the one-mode paper, Conjecture 2).
 
-Same model as Paper 9 (see paper9_core.py, a verbatim copy of its model, F_eps and bracket), but built SPARSE on the
+Same model as the one-mode paper (see paper9_core.py, a verbatim copy of its model, F_eps and bracket), but built SPARSE on the
 Fock basis of total occupation <= nbig (dimension C(N+nbig,N)) instead of the product basis K^N:
   * linear forms Delta_k and squares Delta_k^2 are built as sparse matrices on occupation <= nbig+2 and restricted to
-    occupation <= nbig (so products are correctly truncated, as in Paper 9);
+    occupation <= nbig (so products are correctly truncated, as in the one-mode paper);
   * tau (6 or nq point Gauss-Legendre per cell, exp by spectral calculus), ell = sum |Delta_k|, F_eps(ell) likewise,
     all in the big space (dense hermitian eigh of dimension D);
   * Rayleigh-Ritz of  Op = tau - F(ell)  on occupation <= nsub (lowest eigenpairs), slack = lowest eigenvalue.

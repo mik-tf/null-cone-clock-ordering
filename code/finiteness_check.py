@@ -1,4 +1,4 @@
-"""Finiteness criterion for vacuum moments <0|exp(b Q)|0>, Q = Weyl quadratic form of Xi(t) (Paper 9, r1, item M4).
+"""Finiteness criterion for vacuum moments <0|exp(b Q)|0>, Q = Weyl quadratic form of Xi(t) (the one-mode paper).
 
 Q = r^T S r with S = L^T diag(beta(t)) L, [r_a, r_b] = i J_ab, vacuum <r r^T> = I/2.
 Heisenberg flow  exp(bQ) r exp(-bQ) = T(b) r,  T(b) = expm(-2 i b J S).
