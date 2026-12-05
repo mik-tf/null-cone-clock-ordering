@@ -1,4 +1,4 @@
-"""Q1 first test: higher-precision (mpmath, 40 digits) confirmation of the M=2 coherent-state violation.
+"""Weak-value first test: higher-precision (mpmath, 40 digits) confirmation of the M=2 coherent-state violation.
 Case: eps=0.1, kcap=0.01, coherent state a=(-1,0) of the Williamson mode, Fock cutoff K=34.
 Everything is rebuilt in mpmath (operators, ell_hat = sum |Delta_k| by eigh, tau_hat by Gauss-Legendre nq nodes with
 mp exp(Xi), F_eps via the exact closed-form dmax root, not the spline) and compared with the float64 pipeline."""
@@ -8,7 +8,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, mpmath as mp
 import shear_clock_quantum as sc
-mp.mp.dps = 40   # the paper-9 module needs 40 for its closed form
+mp.mp.dps = 40   # shear_clock_quantum needs 40 for its closed form
 eps, kc, K, NQ = 0.1, 0.01, 34, int(sys.argv[1]) if len(sys.argv) > 1 else 6
 a_disp = (-1 + 0j)/np.sqrt(2)           # alpha for a=(-1,0)
 M = 2; mod = sc.model(M, eps, kc*eps**2); h = mod['h']; L = mod['L']

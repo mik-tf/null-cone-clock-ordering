@@ -1,4 +1,4 @@
-"""Shear-clock quantum, operator inequality (2026-11-26): numbers for shear-clock-quantum-proof.md.
+"""Shear-clock quantum, operator inequality (2026-11-26).
 
 Theorem B (tangent family): for every function c(t), e^x >= e^c (1 + x - c) gives the operator bound
   tau_hat >= A0(c) + sum_k w_k(c) Delta_k^2 >= A0(c) + ell_hat^2 / W(c),   W = sum_k 1/w_k,

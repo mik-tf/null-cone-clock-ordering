@@ -1,5 +1,5 @@
 """Vacuum slack and lowest eigenvalue of tau_K - F(ell_K), Fock-truncated clock inequality.
-usage: p3trunc_vac.py eps kappa nq K1,K2,... [N=1]   (uses build() of clock_ineq.py unchanged)"""
+usage: trunc_vacuum_scan.py eps kappa nq K1,K2,... [N=1]   (uses build() of clock_ineq.py unchanged)"""
 import os, sys, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import clock_ineq as ci

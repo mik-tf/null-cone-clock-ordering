@@ -1,6 +1,6 @@
 """Fock-truncation kill test: operator clock inequality  tau_hat >= F_eps(ell_hat)  at finite N (the one-mode paper, Conjecture 2).
 
-Same model as the one-mode paper (see paper9_core.py, a verbatim copy of its model, F_eps and bracket), but built SPARSE on the
+Same model as the one-mode paper (see clock_core.py, a verbatim copy of its model, F_eps and bracket), but built SPARSE on the
 Fock basis of total occupation <= nbig (dimension C(N+nbig,N)) instead of the product basis K^N:
   * linear forms Delta_k and squares Delta_k^2 are built as sparse matrices on occupation <= nbig+2 and restricted to
     occupation <= nbig (so products are correctly truncated, as in the one-mode paper);
@@ -18,7 +18,7 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np, scipy.sparse as sp
 from scipy.linalg import eigh
-import paper9_core as pc
+import clock_core as pc
 
 def basis(N, nmax):
     """occupation tuples with sum <= nmax, sorted by total occupation (so a lower nmax is a leading block)."""

@@ -1,21 +1,21 @@
-Certificates (python-flint arb, prec 220), vacuum slack tau_K - F(ell_K), N=1, eps=0.1, kappa=1. Script: code/p3trunc_certify.py
-Assumptions: D_max increasing in tau (so F = D_max^-1 is increasing, F(0)=1-eps); L diagonal; the certified statement is about the operators defined by the double-precision data eps, kappa, L of paper9_core.model.
+Certificates (python-flint arb, prec 220), vacuum slack tau_K - F(ell_K), N=1, eps=0.1, kappa=1. Script: code/trunc_vacuum_certify.py
+Assumptions: D_max increasing in tau (so F = D_max^-1 is increasing, F(0)=1-eps); L diagonal; the certified statement is about the operators defined by the double-precision data eps, kappa, L of clock_core.model.
 UB >= <e0|tau_K|e0> (quadrature plus rigorous remainder); LB <= <e0|F(ell_K)|e0> (residual/defect certificate of float eigenpairs, Frobenius Lipschitz stability).
 
-=== K=300 (python3 -I p3trunc_certify.py 0.1 1 300 34 1; wall 697 s) ===
+=== K=300 (python3 -I trunc_vacuum_certify.py 0.1 1 300 34 1; wall 2427 s) ===
 step A: (k, residual, defect) [(0, 9.920702654163688e-64, 4.298131452815512e-65), (1, 9.819426510038413e-64, 5.141637536801089e-65)] eta1=6.099e-62
-step B: ell_hat top eigenvalue 17.0904, residual 6.896e-63 defect 6.955e-65 eta2=3.352e-62
+step B: ell_hat top eigenvalue 17.0904, residual 6.900e-63 defect 7.036e-65 eta2=3.383e-62
 F grid: F_lo(ell=17.375)=[4.4176992e+12 +/- 2.78e+4]  Lip(m)=1.293e+13  mmax=4.418e+12
 ||Delta_k^2||_2 <= row-sum bounds [147.96667015201035, 147.96667015201035]
-t=697s
+t=2426s
 tau vac: quadrature [0.933677489868 +/- 3.94e-14], remainder bound 2.178e-06 (n=34, m=1 per cell), UB=0.93367967
 CERT K=300 eps=0.1 kappa=1: vac tau <= 0.93367967 ; vac F(ell) >= 7.391453 ; slack <= -6.4577733 ; NEGATIVE=True
 
-=== K=400 (python3 -I p3trunc_certify.py 0.1 1 400 32 2; wall 2670 s) ===
+=== K=400 (python3 -I trunc_vacuum_certify.py 0.1 1 400 32 2; wall 9368 s) ===
 step A: (k, residual, defect) [(0, 1.3086285579541127e-63, 5.072396457834417e-65), (1, 1.2861184798141187e-63, 5.89516583277758e-65)] eta1=9.379e-62
-step B: ell_hat top eigenvalue 19.7623, residual 1.155e-62 defect 7.924e-65 eta2=5.198e-62
+step B: ell_hat top eigenvalue 19.7623, residual 1.154e-62 defect 7.933e-65 eta2=5.202e-62
 F grid: F_lo(ell=20.125)=[2.4032928e+17 +/- 1.14e+9]  Lip(m)=7.934e+17  mmax=2.403e+17
 ||Delta_k^2||_2 <= row-sum bounds [197.53680472160397, 197.53680472160397]
-t=2670s
+t=9367s
 tau vac: quadrature [0.933677489868 +/- 3.94e-14], remainder bound 3.307e-05 (n=32, m=2 per cell), UB=0.93371056
 CERT K=400 eps=0.1 kappa=1: vac tau <= 0.93371056 ; vac F(ell) >= 39432.821 ; slack <= -39431.887 ; NEGATIVE=True

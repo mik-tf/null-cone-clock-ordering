@@ -1,5 +1,5 @@
 """Certify (python-flint balls) that the vacuum slack tau_K - F(ell_K) is NEGATIVE, N=1.
-usage: p3trunc_certify.py eps kappa K [n_gl] [m_sub]
+usage: trunc_vacuum_certify.py eps kappa K [n_gl] [m_sub]
 Certified statement (about the operators defined by the double-precision data eps, kappa, L of the one-mode paper's core model):
   UB  >= <e0| tau_K |e0>  (exact integral eps*int e^t exp(Xi_K(t)) dt, composite Gauss-Legendre + rigorous remainder)
   LB  <= <e0| F(ell_K) |e0>  (F = true D_max inverse, from interval dmax; spectral calculus through a rigorous
@@ -9,7 +9,7 @@ Assumptions stated in the output: D_max increasing in tau (so F = D_max^-1 is in
 import os, sys, math, time, numpy as np
 T0 = time.time()
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import paper9_core as pc
+import clock_core as pc
 from scipy.linalg import eigh
 from flint import arb, acb, arb_mat, acb_mat, ctx
 ctx.prec = 220

@@ -1,13 +1,13 @@
 """Cutoff scan of the M=2 (N=1) weak-value margin for the coherent state a=(-1,0), eps=0.1, kcap=0.01.
-Reuses q1_weak_value_clock.py (read only). Prints, for each K, the margin at every level with p>=1e-3 and the minimum.
-Run: nice -n 19 python3 -I q1_k_scan.py   (from code/)"""
+Reuses weak_value_clock.py (read only). Prints, for each K, the margin at every level with p>=1e-3 and the minimum.
+Run: nice -n 19 python3 -I weak_value_k_scan.py   (from code/)"""
 import os, sys
 for v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[v] = "2"
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 import shear_clock_quantum as sc
-import q1_weak_value_clock as q
+import weak_value_clock as q
 eps, kc, Kb = 0.1, 0.01, 160
 spec = [("disp", 0, (-1+0j)/np.sqrt(2))]
 full = q.gaussian_state(1, Kb, spec)

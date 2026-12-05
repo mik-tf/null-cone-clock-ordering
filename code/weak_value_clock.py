@@ -4,7 +4,7 @@ tau_w(l_j) = <l_j|tau|psi>/<l_j|psi>, |l_j> eigenvectors of the (truncated) ell_
 margin_j = Re tau_w(l_j) - F_eps(l_j), kept where p_j >= pmin.  Also the averaged margin <tau> - <F(ell_hat)>.
 States: pure Gaussian = displaced, squeezed (and for N=2 beam-split / two-mode squeezed) vacua of the Williamson modes,
 built in a large Fock space (Kb) then truncated to K and K+4 (same state, truncation loss reported).
-Fixed seed 20261126. Run: nice -n 19 python3 -I q1_weak_value_clock.py N   (N = 1 -> M=2, N = 2 -> M=4)
+Fixed seed 20261126. Run: nice -n 19 python3 -I weak_value_clock.py N   (N = 1 -> M=2, N = 2 -> M=4)
 """
 import os, sys
 for v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"): os.environ[v] = "2"
@@ -79,6 +79,15 @@ def states(N, rng):
             S.append((f"rand{i}", spec, False))
     return S
 
+# Tied minimisers (a and -a give the same value, equal only up to rounding) are resolved by
+# taking the lexicographically smallest a (the state list is ascending in a), so the run
+# reports a=(-1,0), the state the paper names. TIE is the relative tolerance for "tied".
+TIE = 1e-9
+
+def less(x, y):
+    # strictly smaller than y beyond rounding, so tied candidates keep the earlier one
+    return x < y and (not np.isfinite(y) or abs(x - y) > TIE*abs(y))
+
 def analyse(psi, V, lam, tauV, Fl_eig, tau_exp):
     c = V.conj().T @ psi            # <l_j|psi>
     p = np.abs(c)**2
@@ -101,7 +110,7 @@ def main(N):
     cache = {}
     for (spec_label, spec, coh) in S:
         pass
-    print(f"Q1 first test, M={M} (N={N}), seed={SEED}, K={Ks}, Kb={Kb}, {len(S)} states, pmin={PMIN:g}, pkill={PKILL:g}")
+    print(f"Weak-value first test, M={M} (N={N}), seed={SEED}, K={Ks}, Kb={Kb}, {len(S)} states, pmin={PMIN:g}, pkill={PKILL:g}")
     psis = {}; losses = {}
     for lab, spec, coh in S:
         full = gaussian_state(N, Kb, spec)
@@ -121,9 +130,9 @@ def main(N):
                     if losses[(lab, K)] > 1e-4: continue
                     n_used += 1
                     r = analyse(psis[(lab, K)], V, lam, tau, Fl_eig, None)
-                    if best is None or r[0] < best[0][0]: best = (r, lab)
-                    if coh and (bestc is None or r[3] < bestc[0][3]): bestc = (r, lab)
-                    if worstavg is None or r[6] < worstavg[0]: worstavg = (r[6], lab)
+                    if best is None or less(r[0], best[0][0]): best = (r, lab)
+                    if coh and (bestc is None or less(r[3], bestc[0][3])): bestc = (r, lab)
+                    if worstavg is None or less(r[6], worstavg[0]): worstavg = (r[6], lab)
                 res[K] = (best, bestc, worstavg, n_used)
             for K in Ks:
                 best, bestc, wa, n = res[K]

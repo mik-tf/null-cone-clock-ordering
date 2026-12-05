@@ -5,7 +5,7 @@ from scipy.linalg import schur
 mp.mp.dps = 40
 
 def dmax(tau, eps):
-    """Theorem 1 of article D (closed form), as in shear_clock_deeper.py."""
+    """Theorem 1 (closed form)."""
     tau, eps = mp.mpf(tau), mp.mpf(eps)
     lam0, Lam = tau/eps, mp.log(1/eps)
     def beta_of(al):
