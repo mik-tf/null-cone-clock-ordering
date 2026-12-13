@@ -1,0 +1,5 @@
+name = "NullCone"
+defaultTargets = ["NullCone"]
+
+[[lean_lib]]
+name = "NullCone"

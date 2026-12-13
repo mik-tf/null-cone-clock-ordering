@@ -1,0 +1,18 @@
+LEANCHECKER_START 2026-12-12T21:05:55Z
+LEANCHECKER_COMMAND lake env leanchecker NullCone
+  wall 4.88 s, max rss 1036036 kB
+LEANCHECKER_MODULE NullCone RC=0
+LEANCHECKER_COMMAND lake env leanchecker NullCone.Axioms
+  wall 1.53 s, max rss 447300 kB
+LEANCHECKER_MODULE NullCone.Axioms RC=0
+LEANCHECKER_COMMAND lake env leanchecker NullCone.Core
+  wall 2.20 s, max rss 465372 kB
+LEANCHECKER_MODULE NullCone.Core RC=0
+LEANCHECKER_COMMAND lake env leanchecker NullCone.Counter
+  wall 2.19 s, max rss 455468 kB
+LEANCHECKER_MODULE NullCone.Counter RC=0
+LEANCHECKER_COMMAND lake env leanchecker NullCone.Positive
+  wall 2.61 s, max rss 455500 kB
+LEANCHECKER_MODULE NullCone.Positive RC=0
+LEANCHECKER_RC=0
+LEANCHECKER_END 2026-12-12T21:06:09Z

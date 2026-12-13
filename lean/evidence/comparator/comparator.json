@@ -1,0 +1,27 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "NullCone.weighted_cs",
+    "NullCone.cs_identity",
+    "NullCone.tangent_expect",
+    "NullCone.mean_sq_le",
+    "NullCone.clock_expectation_bound",
+    "NullCone.T_ge_G1",
+    "NullCone.T_ge_G2",
+    "NullCone.T_not_ge_F",
+    "NullCone.witness_value",
+    "NullCone.psd_offdiag"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

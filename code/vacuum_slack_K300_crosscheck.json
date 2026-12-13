@@ -1,0 +1,11 @@
+{
+ "K": 300,
+ "eps": 0.1,
+ "kappa": 1.0,
+ "nq": 6,
+ "vac_tau_5sig": 0.93368,
+ "tau_below_cert_ub": true,
+ "F_above_cert_lb": true,
+ "slack_negative": true,
+ "seconds": 5
+}
