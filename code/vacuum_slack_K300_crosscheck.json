@@ -7,5 +7,5 @@
  "tau_below_cert_ub": true,
  "F_above_cert_lb": true,
  "slack_negative": true,
- "seconds": 5
+ "seconds": 2
 }
